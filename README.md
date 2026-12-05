@@ -271,14 +271,19 @@ All protected routes require an `Authorization: Bearer <token>` header.
 
 ---
 
-## Screenshots
+## Application Screenshots
 
-> Add screenshots of your running application in a `screenshots/` folder and update the image paths below before submitting:
+### Login Page
+![ApplyTrack Login Page](screenshots/login.png)
 
-- **Login & Registration:** `<!-- ![Login Page](screenshots/login.png) -->`
-- **Dashboard & Statistics:** `<!-- ![Dashboard](screenshots/dashboard.png) -->`
-- **Add / Edit Application:** `<!-- ![Application Form](screenshots/application-form.png) -->`
-- **Interview Schedule & Upcoming Interviews:** `<!-- ![Interviews](screenshots/interviews.png) -->`
+### Dashboard & Statistics
+![ApplyTrack Dashboard and Statistics](screenshots/dash.png)
+
+### Add Job Application Form
+![ApplyTrack Add Job Application Form](screenshots/app.png)
+
+### Interview Schedule
+![ApplyTrack Interview Schedule](screenshots/inter.png)
 
 ---
 
